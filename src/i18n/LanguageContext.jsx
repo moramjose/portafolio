@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react'
-import es from './es.json'
-import en from './en.json'
+import es from './es.js'
+import en from './en.js'
 
 const translations = { es, en }
 const LanguageContext = createContext()

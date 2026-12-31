@@ -12,7 +12,7 @@ export default function About() {
   const { t } = useLang()
 
   const stats = [
-    { value: '+6', label: t.about.stats.years },
+    { value: '7', label: t.about.stats.years },
     { value: '+20', label: t.about.stats.projects },
     { value: '4', label: t.about.stats.apps },
     { value: '5', label: t.about.stats.countries },
@@ -34,7 +34,6 @@ export default function About() {
             <div className="space-y-4 text-sm sm:text-base text-text-secondary leading-relaxed">
               <p><RichText text={t.about.p1} /></p>
               <p><RichText text={t.about.p2} /></p>
-              <p><RichText text={t.about.p3} /></p>
             </div>
           </AnimateIn>
 

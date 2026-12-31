@@ -64,7 +64,7 @@ export default function Hero() {
             {t.hero.contact}
           </a>
           <a
-            href="https://moraser.org/cv-jose-mora.pdf"
+            href="/cv-jose-mora.pdf"
             target="_blank"
             rel="noopener noreferrer"
             data-umami-event="cv-download"

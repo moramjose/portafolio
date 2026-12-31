@@ -1,16 +1,12 @@
-# React + Vite
+# Portafolio de José Mora
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio bilingüe (ES/EN) con asistente de IA: <https://portafolio-taupe-pi-29.vercel.app>
 
-Currently, two official plugins are available:
+React 19, Vite, Tailwind CSS 4 y una función serverless de Vercel con Gemini (`api/chat.js`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Los textos están en `src/i18n/es.js` y `src/i18n/en.js`; el asistente lee los de `es.js`. El chat necesita `GEMINI_API_KEY` y se prueba con `vercel dev`.

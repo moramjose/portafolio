@@ -9,6 +9,8 @@ const categories = [
       { name: '.NET', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg' },
       { name: 'PHP', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg' },
       { name: 'C#', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg' },
+      { name: 'JavaScript', icon: 'https://cdn.simpleicons.org/javascript' },
+      { name: 'Node.js', icon: 'https://cdn.simpleicons.org/nodedotjs' },
     ],
   },
   {
@@ -20,6 +22,8 @@ const categories = [
       { name: 'React Native', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
       { name: 'Ionic', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg' },
       { name: 'TypeScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
+      { name: 'Astro', icon: 'https://cdn.simpleicons.org/astro/FF5D01' },
+      { name: 'Tailwind CSS', icon: 'https://cdn.simpleicons.org/tailwindcss' },
     ],
   },
   {
@@ -27,6 +31,7 @@ const categories = [
     items: [
       { name: 'MySQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg' },
       { name: 'SQL Server', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg' },
+      { name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
       { name: 'SAP HANA', icon: 'https://cdn.simpleicons.org/sap/1A6FA5' },
       { name: 'Supabase', icon: 'https://cdn.simpleicons.org/supabase/3FCF8E' },
       { name: 'Firebase', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg' },
@@ -46,6 +51,8 @@ const categories = [
     items: [
       { name: 'Gemini', icon: 'https://cdn.simpleicons.org/googlegemini/8E75B2' },
       { name: 'OpenAI', icon: '/icons/openai.svg' },
+      { name: 'Claude Code', icon: 'https://cdn.simpleicons.org/claude' },
+      { name: 'MCP', icon: 'https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF' },
       { name: 'n8n', icon: 'https://cdn.simpleicons.org/n8n/EA4B71' },
       { name: 'Power Automate', icon: '/icons/powerautomate.svg' },
     ],
@@ -57,17 +64,31 @@ const categories = [
       { name: 'WooCommerce', icon: 'https://cdn.simpleicons.org/woocommerce/96588A' },
       { name: 'Shopify', icon: 'https://cdn.simpleicons.org/shopify/7AB55C' },
       { name: 'Moodle', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/moodle/moodle-original.svg' },
+      { name: 'Webflow', icon: 'https://cdn.simpleicons.org/webflow' },
+      { name: 'Sanity', icon: 'https://cdn.simpleicons.org/sanity/F03E2F' },
     ],
   },
   {
     key: 'devopsCloud',
     items: [
       { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
-      { name: 'AWS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg' },
+      { name: 'AWS', icon: 'https://api.iconify.design/fa6-brands/aws.svg?color=%23FF9900' },
       { name: 'Vercel', icon: 'https://cdn.simpleicons.org/vercel/FFFFFF' },
       { name: 'Linux', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg' },
       { name: 'Nginx', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg' },
       { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
+      { name: 'GitHub Actions', icon: 'https://cdn.simpleicons.org/githubactions' },
+      { name: 'Cloudflare', icon: 'https://cdn.simpleicons.org/cloudflare' },
+      { name: 'Grafana', icon: 'https://cdn.simpleicons.org/grafana' },
+    ],
+  },
+  {
+    key: 'integrations',
+    items: [
+      { name: 'Stripe', icon: 'https://cdn.simpleicons.org/stripe' },
+      { name: 'PayPal', icon: 'https://cdn.simpleicons.org/paypal/009CDE' },
+      { name: 'Meta Ads', icon: 'https://cdn.simpleicons.org/meta' },
+      { name: 'Google Analytics', icon: 'https://cdn.simpleicons.org/googleanalytics' },
     ],
   },
 ]
