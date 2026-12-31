@@ -26,6 +26,8 @@ ${plain(es.about.p1)}
 ${plain(es.about.p2)}
 
 ## EXPERIENCIA
+Trabajos actuales, en paralelo: inVicta Business Partners, Faim Lab y la consultora tecnológica (por contratos). Los demás ya terminaron.
+
 ${es.experience.items.map((x) => `### ${x.company} — ${x.role} (${x.location})\n${x.bullets.map((b) => `- ${b}`).join("\n")}`).join("\n\n")}
 
 ## PROYECTOS
