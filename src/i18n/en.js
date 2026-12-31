@@ -44,6 +44,7 @@ export default {
   },
   "experience": {
     "sectionNumber": "02.",
+    "works": "Work",
     "title": "Experience",
     "items": [
       {

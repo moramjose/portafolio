@@ -1,5 +1,6 @@
 import { GoogleGenAI } from "@google/genai";
 import es from "../src/i18n/es.js";
+import works from "../src/works.js";
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 const MODEL = "gemini-2.5-flash-lite";
@@ -28,7 +29,7 @@ ${plain(es.about.p2)}
 ## EXPERIENCIA
 Trabajos actuales, en paralelo: inVicta Business Partners, Faim Lab y la consultora tecnológica (por contratos). Los demás ya terminaron.
 
-${es.experience.items.map((x) => `### ${x.company} — ${x.role} (${x.location})\n${x.bullets.map((b) => `- ${b}`).join("\n")}`).join("\n\n")}
+${es.experience.items.map((x) => `### ${x.company} — ${x.role} (${x.location})\n${x.bullets.map((b) => `- ${b}`).join("\n")}${(works[x.company]?.links ?? []).map(([l, u]) => `\n- Trabajo público: ${l} (${u})`).join("")}`).join("\n\n")}
 
 ## PROYECTOS
 - ${es.projects.homelab.title}: ${es.projects.homelab.description}

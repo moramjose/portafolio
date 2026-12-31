@@ -1,5 +1,6 @@
 import AnimateIn from './AnimateIn'
 import { useLang } from '../i18n/LanguageContext'
+import works from '../works'
 
 const experienceTags = [
   ['Next.js', 'TypeScript', 'Supabase', 'Gemini', 'Microsoft 365'],
@@ -39,7 +40,11 @@ export default function Experience() {
 
                   <div className="bg-bg-card border border-border rounded-lg p-4 sm:p-6 hover:border-primary/30 transition-colors">
                     <h3 className="text-lg font-semibold text-text-primary">{exp.role}</h3>
-                    <p className="text-primary font-medium text-sm">{exp.company}</p>
+                    <p className="text-primary font-medium text-sm">
+                      {works[exp.company]?.site
+                        ? <a href={works[exp.company].site} target="_blank" rel="noopener noreferrer" className="hover:underline">{exp.company}</a>
+                        : exp.company}
+                    </p>
                     {exp.location && <p className="text-text-muted text-xs mb-3">{exp.location}</p>}
                     <ul className="list-disc pl-4 space-y-1.5 text-text-secondary text-sm leading-relaxed mb-4 marker:text-primary">
                       {exp.bullets.map((b) => <li key={b}>{b}</li>)}
@@ -50,10 +55,20 @@ export default function Experience() {
                           {tag}
                         </span>
                       ))}
-                      </div>
                     </div>
+                    {works[exp.company]?.links && (
+                      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mt-4 pt-3 border-t border-border text-sm">
+                        <span className="text-text-muted text-xs font-mono">{t.experience.works}</span>
+                        {works[exp.company].links.map(([label, url]) => (
+                          <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="py-1 text-text-secondary hover:text-primary hover:underline transition-colors">
+                            {label} ↗
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </div>
-                </AnimateIn>
+                </div>
+              </AnimateIn>
             ))}
           </div>
         </div>
